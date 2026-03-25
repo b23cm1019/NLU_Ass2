@@ -1,0 +1,1028 @@
+[
+  {
+    "model_type": "cbow",
+    "parameter_count": 260200,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 100,
+      "window_size": 2,
+      "negative_samples": 3,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d100_w2_neg3"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.6535863797221564,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 260200,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 100,
+      "window_size": 2,
+      "negative_samples": 5,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d100_w2_neg5"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.8156432799533405,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 260200,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 100,
+      "window_size": 2,
+      "negative_samples": 10,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d100_w2_neg10"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.1222360070827788,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 260200,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 100,
+      "window_size": 4,
+      "negative_samples": 3,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d100_w4_neg3"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.7740170544227668,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 260200,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 100,
+      "window_size": 4,
+      "negative_samples": 5,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d100_w4_neg5"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.974322641845298,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 260200,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 100,
+      "window_size": 4,
+      "negative_samples": 10,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d100_w4_neg10"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.332326313035678,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 260200,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 100,
+      "window_size": 6,
+      "negative_samples": 3,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d100_w6_neg3"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.8385799490245043,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 260200,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 100,
+      "window_size": 6,
+      "negative_samples": 5,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d100_w6_neg5"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.0467877947123705,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 260200,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 100,
+      "window_size": 6,
+      "negative_samples": 10,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d100_w6_neg10"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.4481435813735017,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 520400,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 200,
+      "window_size": 2,
+      "negative_samples": 3,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d200_w2_neg3"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.45116533009351883,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 520400,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 200,
+      "window_size": 2,
+      "negative_samples": 5,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d200_w2_neg5"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.5656619686468513,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 520400,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 200,
+      "window_size": 2,
+      "negative_samples": 10,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d200_w2_neg10"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.780093329670155,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 520400,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 200,
+      "window_size": 4,
+      "negative_samples": 3,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d200_w4_neg3"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.5739525485355242,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 520400,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 200,
+      "window_size": 4,
+      "negative_samples": 5,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d200_w4_neg5"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.7232156385362676,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 520400,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 200,
+      "window_size": 4,
+      "negative_samples": 10,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d200_w4_neg10"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.9861201733614491,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 520400,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 200,
+      "window_size": 6,
+      "negative_samples": 3,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d200_w6_neg3"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.6565678789552334,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 520400,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 200,
+      "window_size": 6,
+      "negative_samples": 5,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d200_w6_neg5"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.8219956571021966,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 520400,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 200,
+      "window_size": 6,
+      "negative_samples": 10,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d200_w6_neg10"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.1341002071853232,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 780600,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 300,
+      "window_size": 2,
+      "negative_samples": 3,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d300_w2_neg3"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.35776080204322275,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 780600,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 300,
+      "window_size": 2,
+      "negative_samples": 5,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d300_w2_neg5"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.4530262567300712,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 780600,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 300,
+      "window_size": 2,
+      "negative_samples": 10,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d300_w2_neg10"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.6220933940030832,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 780600,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 300,
+      "window_size": 4,
+      "negative_samples": 3,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d300_w4_neg3"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.47810173852253807,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 780600,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 300,
+      "window_size": 4,
+      "negative_samples": 5,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d300_w4_neg5"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.587509933298668,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 780600,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 300,
+      "window_size": 4,
+      "negative_samples": 10,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d300_w4_neg10"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.8085447987623974,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 780600,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 300,
+      "window_size": 6,
+      "negative_samples": 3,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d300_w6_neg3"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.5575791665938048,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 780600,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 300,
+      "window_size": 6,
+      "negative_samples": 5,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d300_w6_neg5"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.6958620268686683,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "cbow",
+    "parameter_count": 780600,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 300,
+      "window_size": 6,
+      "negative_samples": 10,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_d300_w6_neg10"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.9461585003717811,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 260200,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 100,
+      "window_size": 2,
+      "negative_samples": 3,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d100_w2_neg3"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.9089993346821178,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 260200,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 100,
+      "window_size": 2,
+      "negative_samples": 5,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d100_w2_neg5"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.1509933038191362,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 260200,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 100,
+      "window_size": 2,
+      "negative_samples": 10,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d100_w2_neg10"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.5516651258236025,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 260200,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 100,
+      "window_size": 4,
+      "negative_samples": 3,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d100_w4_neg3"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.1047243979447696,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 260200,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 100,
+      "window_size": 4,
+      "negative_samples": 5,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d100_w4_neg5"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.3959532122389968,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 260200,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 100,
+      "window_size": 4,
+      "negative_samples": 10,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d100_w4_neg10"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.8540712604237237,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 260200,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 100,
+      "window_size": 6,
+      "negative_samples": 3,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d100_w6_neg3"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.2193215089820528,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 260200,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 100,
+      "window_size": 6,
+      "negative_samples": 5,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d100_w6_neg5"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.5300757712288777,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 260200,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 100,
+      "window_size": 6,
+      "negative_samples": 10,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d100_w6_neg10"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 2.0208593710915563,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 520400,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 200,
+      "window_size": 2,
+      "negative_samples": 3,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d200_w2_neg3"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.8167771835813501,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 520400,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 200,
+      "window_size": 2,
+      "negative_samples": 5,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d200_w2_neg5"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.048810881812398,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 520400,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 200,
+      "window_size": 2,
+      "negative_samples": 10,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d200_w2_neg10"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.4377114828304283,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 520400,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 200,
+      "window_size": 4,
+      "negative_samples": 3,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d200_w4_neg3"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.0400636481604397,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 520400,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 200,
+      "window_size": 4,
+      "negative_samples": 5,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d200_w4_neg5"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.3192976662959333,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 520400,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 200,
+      "window_size": 4,
+      "negative_samples": 10,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d200_w4_neg10"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.7718060947046048,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 520400,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 200,
+      "window_size": 6,
+      "negative_samples": 3,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d200_w6_neg3"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.1659825138488877,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 520400,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 200,
+      "window_size": 6,
+      "negative_samples": 5,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d200_w6_neg5"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.4757680522893326,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 520400,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 200,
+      "window_size": 6,
+      "negative_samples": 10,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d200_w6_neg10"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.9544439667344358,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 780600,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 300,
+      "window_size": 2,
+      "negative_samples": 3,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d300_w2_neg3"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 0.8118304619503656,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 780600,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 300,
+      "window_size": 2,
+      "negative_samples": 5,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d300_w2_neg5"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.0506761518127374,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 780600,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 300,
+      "window_size": 2,
+      "negative_samples": 10,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d300_w2_neg10"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.4442183844530398,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 780600,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 300,
+      "window_size": 4,
+      "negative_samples": 3,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d300_w4_neg3"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.048204071175497,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 780600,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 300,
+      "window_size": 4,
+      "negative_samples": 5,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d300_w4_neg5"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.3316559585393664,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 780600,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 300,
+      "window_size": 4,
+      "negative_samples": 10,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d300_w4_neg10"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.78998352828417,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 780600,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 300,
+      "window_size": 6,
+      "negative_samples": 3,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d300_w6_neg3"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.1808011374558154,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 780600,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 300,
+      "window_size": 6,
+      "negative_samples": 5,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d300_w6_neg5"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.4910199725002338,
+    "experiment_phase": "primary_grid"
+  },
+  {
+    "model_type": "skipgram",
+    "parameter_count": 780600,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 300,
+      "window_size": 6,
+      "negative_samples": 10,
+      "epochs": 10,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_d300_w6_neg10"
+    },
+    "epochs_completed": 10,
+    "final_avg_loss": 1.977848306639672,
+    "experiment_phase": "primary_grid"
+  }
+]

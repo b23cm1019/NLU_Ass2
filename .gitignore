@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+Thumbs.db
+.DS_Store
+
+# Training binaries are reproducible and can be large.
+*.pt
+
+# Temporary tuning scratch directory used by Problem 2.
+prob2/_tuning_tmp/

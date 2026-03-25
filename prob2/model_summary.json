@@ -1,0 +1,89 @@
+{
+  "rnn": {
+    "model_type": "rnn",
+    "architecture": "Embedding(64) -> vanilla RNN(hidden=64, layers=1) -> dropout(0.1) -> linear vocabulary projection",
+    "trainable_parameters": 11932,
+    "hyperparameters": {
+      "embedding_dim": 64,
+      "hidden_dim": 64,
+      "num_layers": 1,
+      "dropout": 0.1,
+      "epochs": 30,
+      "batch_size": 64,
+      "learning_rate": 0.002,
+      "validation_ratio": 0.1,
+      "seed": 42
+    },
+    "best_validation": {
+      "epoch": 12,
+      "val_loss": 1.8306434241153842,
+      "val_perplexity": 6.237898982207868
+    },
+    "generation_metrics": {
+      "total_generated": 300,
+      "unique_generated": 291,
+      "novel_count": 284,
+      "novelty": 0.9466666666666667,
+      "diversity": 0.97,
+      "avg_length": 6.58
+    }
+  },
+  "bilstm": {
+    "model_type": "bilstm",
+    "architecture": "Embedding(64) -> bidirectional LSTM(hidden=256, layers=2) trained on prefix-only contexts -> dropout(0.1) -> linear vocabulary projection",
+    "trainable_parameters": 2252572,
+    "hyperparameters": {
+      "embedding_dim": 64,
+      "hidden_dim": 256,
+      "num_layers": 2,
+      "dropout": 0.1,
+      "epochs": 30,
+      "batch_size": 64,
+      "learning_rate": 0.0005,
+      "validation_ratio": 0.1,
+      "seed": 42
+    },
+    "best_validation": {
+      "epoch": 8,
+      "val_loss": 1.8147574997784799,
+      "val_perplexity": 6.139587145664103
+    },
+    "generation_metrics": {
+      "total_generated": 300,
+      "unique_generated": 295,
+      "novel_count": 294,
+      "novelty": 0.98,
+      "diversity": 0.9833333333333333,
+      "avg_length": 5.46
+    }
+  },
+  "attn": {
+    "model_type": "attn",
+    "architecture": "Embedding(64) -> vanilla RNN(hidden=128, layers=1) + causal self-attention -> dropout(0.1) -> linear vocabulary projection",
+    "trainable_parameters": 82972,
+    "hyperparameters": {
+      "embedding_dim": 64,
+      "hidden_dim": 128,
+      "num_layers": 1,
+      "dropout": 0.1,
+      "epochs": 30,
+      "batch_size": 64,
+      "learning_rate": 0.001,
+      "validation_ratio": 0.1,
+      "seed": 42
+    },
+    "best_validation": {
+      "epoch": 7,
+      "val_loss": 1.8321760122041058,
+      "val_perplexity": 6.247466441501033
+    },
+    "generation_metrics": {
+      "total_generated": 300,
+      "unique_generated": 296,
+      "novel_count": 291,
+      "novelty": 0.97,
+      "diversity": 0.9866666666666667,
+      "avg_length": 6.28
+    }
+  }
+}

@@ -1,0 +1,408 @@
+{
+  "embeddings_file": "cbow_d200_w2_neg5_embeddings.pt",
+  "config": {
+    "corpus_path": "cleaned_corpus.txt",
+    "model_type": "cbow",
+    "embedding_dim": 200,
+    "window_size": 2,
+    "negative_samples": 5,
+    "epochs": 6,
+    "batch_size": 256,
+    "lr": 0.003,
+    "seed": 42,
+    "out_prefix": "cbow_d200_w2_neg5"
+  },
+  "similarity_measure": "cosine_similarity",
+  "nearest_neighbors": {
+    "research": [
+      {
+        "word": "committed",
+        "score": 0.3978
+      },
+      {
+        "word": "oversight",
+        "score": 0.3889
+      },
+      {
+        "word": "journal",
+        "score": 0.3856
+      },
+      {
+        "word": "assistant",
+        "score": 0.3581
+      },
+      {
+        "word": "center",
+        "score": 0.346
+      }
+    ],
+    "student": [
+      {
+        "word": "allowed",
+        "score": 0.4777
+      },
+      {
+        "word": "admitted",
+        "score": 0.4304
+      },
+      {
+        "word": "eligible",
+        "score": 0.4059
+      },
+      {
+        "word": "submit",
+        "score": 0.404
+      },
+      {
+        "word": "additional",
+        "score": 0.3985
+      }
+    ],
+    "phd": [
+      {
+        "word": "feb",
+        "score": 0.3683
+      },
+      {
+        "word": "provisionally",
+        "score": 0.3554
+      },
+      {
+        "word": "advertisement",
+        "score": 0.354
+      },
+      {
+        "word": "admission",
+        "score": 0.3362
+      },
+      {
+        "word": "postgraduate",
+        "score": 0.3332
+      }
+    ],
+    "exam": [
+      {
+        "word": "file",
+        "score": 0.418
+      },
+      {
+        "word": "examination",
+        "score": 0.3973
+      },
+      {
+        "word": "performance",
+        "score": 0.3459
+      },
+      {
+        "word": "examinations",
+        "score": 0.3401
+      },
+      {
+        "word": "structure",
+        "score": 0.3188
+      }
+    ]
+  },
+  "analogies": [
+    {
+      "query": "student:students::course:?",
+      "results": [
+        {
+          "word": "engagement",
+          "score": 0.3417
+        },
+        {
+          "word": "optimization",
+          "score": 0.3092
+        },
+        {
+          "word": "study",
+          "score": 0.3064
+        },
+        {
+          "word": "title",
+          "score": 0.294
+        },
+        {
+          "word": "unique",
+          "score": 0.2913
+        }
+      ]
+    },
+    {
+      "query": "course:courses::program:?",
+      "results": [
+        {
+          "word": "objective",
+          "score": 0.4089
+        },
+        {
+          "word": "options",
+          "score": 0.3358
+        },
+        {
+          "word": "curriculum",
+          "score": 0.3162
+        },
+        {
+          "word": "details",
+          "score": 0.3036
+        },
+        {
+          "word": "therapeutic",
+          "score": 0.2948
+        }
+      ]
+    },
+    {
+      "query": "admission:admissions::examination:?",
+      "results": [
+        {
+          "word": "examinations",
+          "score": 0.3281
+        },
+        {
+          "word": "agricultural",
+          "score": 0.3037
+        },
+        {
+          "word": "examiners",
+          "score": 0.2982
+        },
+        {
+          "word": "computer",
+          "score": 0.2954
+        },
+        {
+          "word": "earn",
+          "score": 0.2921
+        }
+      ]
+    },
+    {
+      "query": "project:projects::department:?",
+      "results": [
+        {
+          "word": "collaborations",
+          "score": 0.4075
+        },
+        {
+          "word": "labs",
+          "score": 0.3553
+        },
+        {
+          "word": "tracks",
+          "score": 0.3483
+        },
+        {
+          "word": "welcome",
+          "score": 0.3324
+        },
+        {
+          "word": "interdisciplinary",
+          "score": 0.3292
+        }
+      ]
+    },
+    {
+      "query": "undergraduate:postgraduate::btech:?",
+      "results": [
+        {
+          "word": "how",
+          "score": 0.3316
+        },
+        {
+          "word": "tech",
+          "score": 0.3309
+        },
+        {
+          "word": "rajasthan",
+          "score": 0.3134
+        },
+        {
+          "word": "norms",
+          "score": 0.3093
+        },
+        {
+          "word": "full",
+          "score": 0.3046
+        }
+      ]
+    },
+    {
+      "query": "postgraduate:doctoral::mtech:?",
+      "results": [
+        {
+          "word": "relevant",
+          "score": 0.3029
+        },
+        {
+          "word": "enable",
+          "score": 0.2848
+        },
+        {
+          "word": "flexibility",
+          "score": 0.2707
+        },
+        {
+          "word": "currently",
+          "score": 0.2676
+        },
+        {
+          "word": "students",
+          "score": 0.2564
+        }
+      ]
+    },
+    {
+      "query": "btech:mtech::undergraduate:?",
+      "results": [
+        {
+          "word": "programmes",
+          "score": 0.4381
+        },
+        {
+          "word": "regulations",
+          "score": 0.4128
+        },
+        {
+          "word": "postgraduate",
+          "score": 0.3902
+        },
+        {
+          "word": "rules",
+          "score": 0.3634
+        },
+        {
+          "word": "doctoral",
+          "score": 0.3568
+        }
+      ]
+    },
+    {
+      "query": "mtech:phd::postgraduate:?",
+      "results": [
+        {
+          "word": "undergraduate",
+          "score": 0.3708
+        },
+        {
+          "word": "downward",
+          "score": 0.3553
+        },
+        {
+          "word": "result",
+          "score": 0.3398
+        },
+        {
+          "word": "events",
+          "score": 0.3329
+        },
+        {
+          "word": "applied",
+          "score": 0.3308
+        }
+      ]
+    },
+    {
+      "query": "semester:credits::course:?",
+      "results": [
+        {
+          "word": "courses",
+          "score": 0.3833
+        },
+        {
+          "word": "audit",
+          "score": 0.3757
+        },
+        {
+          "word": "title",
+          "score": 0.3715
+        },
+        {
+          "word": "compulsory",
+          "score": 0.3356
+        },
+        {
+          "word": "earned",
+          "score": 0.3297
+        }
+      ]
+    },
+    {
+      "query": "committee:senate::department:?",
+      "results": [
+        {
+          "word": "meeting",
+          "score": 0.3577
+        },
+        {
+          "word": "held",
+          "score": 0.3066
+        },
+        {
+          "word": "dept",
+          "score": 0.3026
+        },
+        {
+          "word": "items",
+          "score": 0.288
+        },
+        {
+          "word": "curriculum",
+          "score": 0.2712
+        }
+      ]
+    },
+    {
+      "query": "science:engineering::materials:?",
+      "results": [
+        {
+          "word": "welcome",
+          "score": 0.387
+        },
+        {
+          "word": "medal",
+          "score": 0.3591
+        },
+        {
+          "word": "thermofluids",
+          "score": 0.3508
+        },
+        {
+          "word": "chemical",
+          "score": 0.3487
+        },
+        {
+          "word": "structural",
+          "score": 0.3392
+        }
+      ]
+    },
+    {
+      "query": "research:technology::science:?",
+      "results": [
+        {
+          "word": "master",
+          "score": 0.4121
+        },
+        {
+          "word": "pharmacy",
+          "score": 0.4014
+        },
+        {
+          "word": "geotechnical",
+          "score": 0.3987
+        },
+        {
+          "word": "masters",
+          "score": 0.3927
+        },
+        {
+          "word": "agricultural",
+          "score": 0.3852
+        }
+      ]
+    }
+  ]
+}

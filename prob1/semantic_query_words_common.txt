@@ -1,0 +1,5 @@
+# Assignment Task-3 query words
+research
+student
+phd
+exam

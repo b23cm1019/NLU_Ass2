@@ -1,0 +1,54 @@
+# Query: research
+research
+journal
+journals
+publishing
+overview
+groups
+instrumentation
+ongoing
+center
+technology
+projects
+
+# Query: student
+student
+students
+allowed
+admitted
+eligible
+submit
+additional
+academics
+exempted
+provisional
+dues
+card
+
+# Query: phd
+phd
+doctoral
+postgraduate
+admission
+admissions
+interview
+provisionally
+advertisement
+rolling
+round
+undergraduate
+january
+feb
+
+# Query: exam
+exam
+examination
+examinations
+performance
+comprehensive
+structure
+test
+grade
+semester
+evaluation
+dual

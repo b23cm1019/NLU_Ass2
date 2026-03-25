@@ -1,0 +1,50 @@
+{
+  "rnn": {
+    "run_name": "rnn_h64_l1_lr0p002",
+    "model_type": "rnn",
+    "hidden_dim": 64,
+    "num_layers": 1,
+    "learning_rate": 0.002,
+    "embedding_dim": 64,
+    "dropout": 0.1,
+    "batch_size": 64,
+    "epochs": 20,
+    "best_epoch": 12,
+    "best_val_loss": 1.8306434241153842,
+    "best_val_ppl": 6.237898982207868,
+    "final_train_loss": 1.6724734730232098,
+    "final_train_ppl": 5.325323564432633
+  },
+  "bilstm": {
+    "run_name": "bilstm_h256_l2_lr0p0005",
+    "model_type": "bilstm",
+    "hidden_dim": 256,
+    "num_layers": 2,
+    "learning_rate": 0.0005,
+    "embedding_dim": 64,
+    "dropout": 0.1,
+    "batch_size": 64,
+    "epochs": 20,
+    "best_epoch": 8,
+    "best_val_loss": 1.8147574997784799,
+    "best_val_ppl": 6.139587145664103,
+    "final_train_loss": 1.2298852456599951,
+    "final_train_ppl": 3.4208369578777007
+  },
+  "attn": {
+    "run_name": "attn_h128_l1_lr0p001",
+    "model_type": "attn",
+    "hidden_dim": 128,
+    "num_layers": 1,
+    "learning_rate": 0.001,
+    "embedding_dim": 64,
+    "dropout": 0.1,
+    "batch_size": 64,
+    "epochs": 20,
+    "best_epoch": 7,
+    "best_val_loss": 1.8321760122041058,
+    "best_val_ppl": 6.247466441501033,
+    "final_train_loss": 1.4847030971585087,
+    "final_train_ppl": 4.413654791575645
+  }
+}

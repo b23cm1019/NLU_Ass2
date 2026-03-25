@@ -1,0 +1,408 @@
+{
+  "embeddings_file": "skipgram_d200_w2_neg5_embeddings.pt",
+  "config": {
+    "corpus_path": "cleaned_corpus.txt",
+    "model_type": "skipgram",
+    "embedding_dim": 200,
+    "window_size": 2,
+    "negative_samples": 5,
+    "epochs": 6,
+    "batch_size": 256,
+    "lr": 0.003,
+    "seed": 42,
+    "out_prefix": "skipgram_d200_w2_neg5"
+  },
+  "similarity_measure": "cosine_similarity",
+  "nearest_neighbors": {
+    "research": [
+      {
+        "word": "oversight",
+        "score": 0.4484
+      },
+      {
+        "word": "instrumentation",
+        "score": 0.3915
+      },
+      {
+        "word": "overview",
+        "score": 0.3828
+      },
+      {
+        "word": "journal",
+        "score": 0.3689
+      },
+      {
+        "word": "ongoing",
+        "score": 0.3533
+      }
+    ],
+    "student": [
+      {
+        "word": "card",
+        "score": 0.4394
+      },
+      {
+        "word": "allowed",
+        "score": 0.4245
+      },
+      {
+        "word": "dora",
+        "score": 0.4124
+      },
+      {
+        "word": "admitted",
+        "score": 0.3977
+      },
+      {
+        "word": "met",
+        "score": 0.3867
+      }
+    ],
+    "phd": [
+      {
+        "word": "provisionally",
+        "score": 0.4319
+      },
+      {
+        "word": "rolling",
+        "score": 0.3788
+      },
+      {
+        "word": "interview",
+        "score": 0.3758
+      },
+      {
+        "word": "aide",
+        "score": 0.3739
+      },
+      {
+        "word": "admissions",
+        "score": 0.3705
+      }
+    ],
+    "exam": [
+      {
+        "word": "file",
+        "score": 0.4504
+      },
+      {
+        "word": "comprehensive",
+        "score": 0.4221
+      },
+      {
+        "word": "hospital",
+        "score": 0.3732
+      },
+      {
+        "word": "applicant",
+        "score": 0.364
+      },
+      {
+        "word": "interview",
+        "score": 0.3609
+      }
+    ]
+  },
+  "analogies": [
+    {
+      "query": "student:students::course:?",
+      "results": [
+        {
+          "word": "code",
+          "score": 0.3211
+        },
+        {
+          "word": "title",
+          "score": 0.303
+        },
+        {
+          "word": "postgraduate",
+          "score": 0.2804
+        },
+        {
+          "word": "elective",
+          "score": 0.278
+        },
+        {
+          "word": "units",
+          "score": 0.2603
+        }
+      ]
+    },
+    {
+      "query": "course:courses::program:?",
+      "results": [
+        {
+          "word": "objective",
+          "score": 0.4155
+        },
+        {
+          "word": "doctorial",
+          "score": 0.3035
+        },
+        {
+          "word": "curriculum",
+          "score": 0.2967
+        },
+        {
+          "word": "options",
+          "score": 0.2928
+        },
+        {
+          "word": "overview",
+          "score": 0.2885
+        }
+      ]
+    },
+    {
+      "query": "admission:admissions::examination:?",
+      "results": [
+        {
+          "word": "agricultural",
+          "score": 0.312
+        },
+        {
+          "word": "days",
+          "score": 0.3021
+        },
+        {
+          "word": "granted",
+          "score": 0.2897
+        },
+        {
+          "word": "examinations",
+          "score": 0.2874
+        },
+        {
+          "word": "voce",
+          "score": 0.2855
+        }
+      ]
+    },
+    {
+      "query": "project:projects::department:?",
+      "results": [
+        {
+          "word": "collaborations",
+          "score": 0.3494
+        },
+        {
+          "word": "approach",
+          "score": 0.3374
+        },
+        {
+          "word": "laboratories",
+          "score": 0.2873
+        },
+        {
+          "word": "sample",
+          "score": 0.2858
+        },
+        {
+          "word": "overview",
+          "score": 0.2794
+        }
+      ]
+    },
+    {
+      "query": "undergraduate:postgraduate::btech:?",
+      "results": [
+        {
+          "word": "how",
+          "score": 0.3588
+        },
+        {
+          "word": "mtech",
+          "score": 0.3532
+        },
+        {
+          "word": "file",
+          "score": 0.3449
+        },
+        {
+          "word": "strengthen",
+          "score": 0.3247
+        },
+        {
+          "word": "norms",
+          "score": 0.3217
+        }
+      ]
+    },
+    {
+      "query": "postgraduate:doctoral::mtech:?",
+      "results": [
+        {
+          "word": "cse",
+          "score": 0.2681
+        },
+        {
+          "word": "upcoming",
+          "score": 0.2648
+        },
+        {
+          "word": "mba",
+          "score": 0.2556
+        },
+        {
+          "word": "years",
+          "score": 0.2552
+        },
+        {
+          "word": "phd",
+          "score": 0.2531
+        }
+      ]
+    },
+    {
+      "query": "btech:mtech::undergraduate:?",
+      "results": [
+        {
+          "word": "calendar",
+          "score": 0.3775
+        },
+        {
+          "word": "doctorial",
+          "score": 0.3234
+        },
+        {
+          "word": "rules",
+          "score": 0.3203
+        },
+        {
+          "word": "postgraduate",
+          "score": 0.3004
+        },
+        {
+          "word": "graduation",
+          "score": 0.3
+        }
+      ]
+    },
+    {
+      "query": "mtech:phd::postgraduate:?",
+      "results": [
+        {
+          "word": "regulations",
+          "score": 0.3771
+        },
+        {
+          "word": "undergraduate",
+          "score": 0.3709
+        },
+        {
+          "word": "news",
+          "score": 0.3678
+        },
+        {
+          "word": "doctorial",
+          "score": 0.363
+        },
+        {
+          "word": "events",
+          "score": 0.3517
+        }
+      ]
+    },
+    {
+      "query": "semester:credits::course:?",
+      "results": [
+        {
+          "word": "title",
+          "score": 0.3418
+        },
+        {
+          "word": "courses",
+          "score": 0.3357
+        },
+        {
+          "word": "audit",
+          "score": 0.3269
+        },
+        {
+          "word": "masters",
+          "score": 0.3213
+        },
+        {
+          "word": "load",
+          "score": 0.3193
+        }
+      ]
+    },
+    {
+      "query": "committee:senate::department:?",
+      "results": [
+        {
+          "word": "meeting",
+          "score": 0.3772
+        },
+        {
+          "word": "dept",
+          "score": 0.3553
+        },
+        {
+          "word": "items",
+          "score": 0.3108
+        },
+        {
+          "word": "metallurgical",
+          "score": 0.3054
+        },
+        {
+          "word": "curriculum",
+          "score": 0.2827
+        }
+      ]
+    },
+    {
+      "query": "science:engineering::materials:?",
+      "results": [
+        {
+          "word": "nanomaterials",
+          "score": 0.3741
+        },
+        {
+          "word": "micro",
+          "score": 0.3633
+        },
+        {
+          "word": "characterization",
+          "score": 0.3575
+        },
+        {
+          "word": "metallurgical",
+          "score": 0.3533
+        },
+        {
+          "word": "mechanics",
+          "score": 0.349
+        }
+      ]
+    },
+    {
+      "query": "research:technology::science:?",
+      "results": [
+        {
+          "word": "pharmacy",
+          "score": 0.3432
+        },
+        {
+          "word": "humanities",
+          "score": 0.3343
+        },
+        {
+          "word": "agricultural",
+          "score": 0.3285
+        },
+        {
+          "word": "geotechnical",
+          "score": 0.299
+        },
+        {
+          "word": "admission",
+          "score": 0.2885
+        }
+      ]
+    }
+  ]
+}

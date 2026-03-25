@@ -1,0 +1,19 @@
+# Pluralization and lexical variation
+student:students:course
+course:courses:program
+admission:admissions:examination
+project:projects:department
+
+# Degree and programme progression
+undergraduate:postgraduate:btech
+postgraduate:doctoral:mtech
+btech:mtech:undergraduate
+mtech:phd:postgraduate
+
+# Curriculum and administration
+semester:credits:course
+committee:senate:department
+
+# Discipline and topic relations
+science:engineering:materials
+research:technology:science

@@ -1,0 +1,42 @@
+{
+  "cbow": {
+    "model_type": "cbow",
+    "parameter_count": 780600,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "cbow",
+      "embedding_dim": 300,
+      "window_size": 2,
+      "negative_samples": 3,
+      "epochs": 14,
+      "batch_size": 256,
+      "lr": 0.005,
+      "seed": 42,
+      "out_prefix": "prob1\\cbow_best_lr0p005_e14"
+    },
+    "epochs_completed": 14,
+    "final_avg_loss": 0.21525251984068777,
+    "experiment_phase": "secondary_tuning",
+    "base_best_run": "prob1\\cbow_d300_w2_neg3"
+  },
+  "skipgram": {
+    "model_type": "skipgram",
+    "parameter_count": 780600,
+    "config": {
+      "corpus_path": "cleaned_corpus.txt",
+      "model_type": "skipgram",
+      "embedding_dim": 300,
+      "window_size": 2,
+      "negative_samples": 3,
+      "epochs": 14,
+      "batch_size": 256,
+      "lr": 0.003,
+      "seed": 42,
+      "out_prefix": "prob1\\skipgram_best_lr0p003_e14"
+    },
+    "epochs_completed": 14,
+    "final_avg_loss": 0.8047509326903096,
+    "experiment_phase": "secondary_tuning",
+    "base_best_run": "prob1\\skipgram_d300_w2_neg3"
+  }
+}
